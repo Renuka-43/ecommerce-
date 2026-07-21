@@ -190,15 +190,6 @@ screenshots/
 └── admin-dashboard.png
 ```
 
-Example:
-
-```markdown
-## Home Page
-
-![Home](screenshots/home.png)
-```
-
----
 
 ## 🔒 Security Features
 
